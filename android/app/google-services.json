@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "378087957884",
+    "project_id": "plenumswim",
+    "storage_bucket": "plenumswim.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378087957884:android:56ff9b7566c56a0575f0f9",
+        "android_client_info": {
+          "package_name": "com.example.plenumswim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATUnHMj7anvcniEV3M_p9LdRLas7H2nl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
